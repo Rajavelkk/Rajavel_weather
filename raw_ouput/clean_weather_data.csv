@@ -1,0 +1,5 @@
+city,temperature_c,feels_like_c,humidity,weather_description,wind_speed_kmph,pressure_hpa,scraped_time
+Bangalore,19,19,83,Mist,20,1021,2026-01-04 10:18:56.328138
+Chennai,26,27,84,Mist,18,1016,2026-01-04 10:18:58.587328
+Delhi,10,10,82,Mist,6,1021,2026-01-04 10:19:03.760069
+Mumbai,26,27,61,Haze,12,1016,2026-01-04 10:19:07.208826
